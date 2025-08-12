@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "jigyashu",
+    "password": "jigyashu",
+    "database": "futsal_booking",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "jigyashu",
+    "password": "jigyashu",
+    "database": "futsal_booking_test",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "jigyashu",
+    "password": "jigyashu",
+    "database": "futsal_booking_prod",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}
